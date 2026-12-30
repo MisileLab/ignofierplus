@@ -13,4 +13,4 @@ edition = "2021"
 [dependencies]
 dirs = "7.0.0"
 requestty = "0.7.0"
-walkdir = "2.5.0"
+walkdir = "3.0.0"
